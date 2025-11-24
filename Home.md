@@ -85,7 +85,8 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-# Plantilla Integral de Implantación de Software - Proyecto Inmotech
+# Plantilla Integral de Implantación de Software - Proyecto Inmotech 
+[ver documentacion](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/plantilla-integral-implantacion.md)
 
 
 
