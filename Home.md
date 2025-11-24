@@ -64,7 +64,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 ## Checklist de Calidad
 - Preguntas basadas en ISO 25010 para backend y frontend
 - Evaluación de funcionalidad, fiabilidad, usabilidad, seguridad, mantenibilidad y portabilidad
-- [Ver checklist](./12102025/actividad-3/checklist-calidad-ISO25010.md)
+- [Ver checklist](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/12102025/actividad-3/checklist-calidad-ISO25010.md)
 
 ## Reportes y Análisis
 - Resultados del checklist exportados y graficados
