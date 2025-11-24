@@ -10,6 +10,21 @@
 - [Checklist de Calidad](#checklist-de-calidad)
 - [Reportes y Análisis](#reportes-y-análisis)
 - [Recursos y Documentación](#recursos-y-documentación)
+- [Plantilla Integral de Implantación](#plantilla-integral-de-implantación)
+  - [1. Introducción](#1-introducción)
+  - [2. Análisis de Condiciones del Sistema](#2-análisis-de-condiciones-del-sistema-fase-1--módulo-2)
+  - [3. Estrategia de Implantación](#3-estrategia-de-implantación-fase-2--módulo-3)
+  - [4. Cronograma y Hitos](#4-cronograma-y-hitos-fase-2--módulo-3)
+  - [5. Asignación de Recursos](#5-asignación-de-recursos-fase-2)
+  - [6. Planificación Técnica](#6-planificación-técnica-fase-2--módulo-4)
+    - [6.1 Plan de Migración de Datos](#61-plan-de-migración-de-datos-ver-documento)
+    - [6.2 Plan de Pruebas y Rollback](#62-plan-de-pruebas-y-rollback-ver-documento)
+    - [6.3 Matriz de Riesgos y Planes de Contingencia](#63-matriz-de-riesgos-y-planes-de-contingencia)
+  - [7. Ejecución y Monitoreo](#7-ejecución-y-monitoreo-fase-3--módulo-5)
+    - [Checklist de Implantación y Validación Final](#checklist-de-implantación-y-validación-final)
+  - [8. Soporte Post-Implantación](#8-soporte-post-implantación-fase-4--módulo-6)
+  - [9. Integración y Presentación](#9-integración-y-presentación-módulo-7)
+  - [Inmotech Móvil](#inmotech-móvil)
 
 ---
 
