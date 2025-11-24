@@ -62,7 +62,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 - **JIRA/TestRail**: Gestión de incidencias y pruebas (opcional)
 
 ## Checklist de Calidad
-- Preguntas basadas en ISO 25010 para backend y frontend
+- Preguntas basadas en ISO 25010 para backend y frontend [¿por que ISO 25010?](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/12102025/actividad-1/actividad-1-analisis-modelos-calidad.md)
 - Evaluación de funcionalidad, fiabilidad, usabilidad, seguridad, mantenibilidad y portabilidad
 - [Ver checklist](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/12102025/actividad-3/checklist-calidad-ISO25010.md)
 
