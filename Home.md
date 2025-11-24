@@ -76,7 +76,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 - [Arquitectura técnica](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/fase%202/documentacion/02-arquitectura-tecnica.md)
 - [Roles y permisos](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/fase%202/documentacion/03-roles-y-permisos.md)
 - [Casos de uso](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/fase%202/documentacion/04-casos-de-uso.md)
-- [API documentación](../documentacion/05-api-documentacion.md)
+- [API documentación](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/fase%202/documentacion/05-api-documentacion.md)
 
 ---
 
