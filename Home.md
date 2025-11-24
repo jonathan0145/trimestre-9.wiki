@@ -69,7 +69,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 ## Reportes y Análisis
 - Resultados del checklist exportados y graficados
 - Análisis de resultados y conclusiones
-- [Ver análisis](./12102025/actividad-3/analisis-resultados-ISO25010.md)
+- [Ver análisis](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/12102025/actividad-3/analisis-resultados-ISO25010.md)
 
 ## Recursos y Documentación
 - [Requisitos del sistema](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/fase%202/documentacion/01-requisitos-del-sistema.md)
