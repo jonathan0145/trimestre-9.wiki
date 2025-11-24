@@ -29,7 +29,6 @@
 ---
 
 ## Introducción [Diapositiva](https://www.canva.com/design/DAG2EjO9gGM/TMCXZntBM6VVzkRXnW-j0Q/edit?) 
-utm_content=DAG2EjO9gGM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 Este proyecto integra un sistema de gestión de propiedades con backend en Node.js y frontend en React, siguiendo buenas prácticas y modelos de calidad reconocidos.
 
 ## Estructura del Proyecto
