@@ -42,7 +42,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 - **Buenas prácticas de desarrollo**: Modularidad, documentación, pruebas
 
 ## Herramientas Utilizadas
-- **Google Forms**: [Checklist de calidad](##Checklist de Calidad)
+- **Google Forms**: [Checklist de calidad](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/12102025/actividad-3/checklist-calidad-ISO25010.md)
 - **Google Sheets**: Reportes automáticos
 - **SonarQube**: Análisis estático de código (opcional)
 - **JIRA/TestRail**: Gestión de incidencias y pruebas (opcional)
