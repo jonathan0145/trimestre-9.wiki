@@ -45,7 +45,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 - **Google Forms**: [Checklist de calidad](https://docs.google.com/forms/d/e/1FAIpQLSdIzeJUoyv9q0HWsdUvZDzplfG48JLRX301sFJ4Z3HzVe4Zog/viewform)
 - **Google Sheets**: [Reportes automáticos](https://docs.google.com/spreadsheets/d/16KmWtrbSy7ZfVbz_W65NMoz2f2ARImRggA5cGpTaQT0/edit?gid=1436585710#gid=1436585710)
 - **SonarQube**: [Análisis estático de código](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/19102025/piden/Reporte-Artefacto-Analisis-Estatico-Codigo.md)
-- **JIRA/TestRail**: Gestión de incidencias y pruebas (opcional)
+- **JIRA/TestRail**: Gestión de incidencias y pruebas (❌)
 
 ## Checklist de Calidad
 - Preguntas basadas en ISO 25010 para backend y frontend [¿por que ISO 25010?](https://github.com/jonathan0145/trimestre-9/blob/main/Clase/12102025/actividad-1/actividad-1-analisis-modelos-calidad.md)
