@@ -43,7 +43,7 @@ Este proyecto integra un sistema de gestión de propiedades con backend en Node.
 
 ## Herramientas Utilizadas
 - **Google Forms**: [Checklist de calidad](https://docs.google.com/forms/d/e/1FAIpQLSdIzeJUoyv9q0HWsdUvZDzplfG48JLRX301sFJ4Z3HzVe4Zog/viewform)
-- **Google Sheets**: Reportes automáticos
+- **Google Sheets**: [Reportes automáticos](https://docs.google.com/spreadsheets/d/16KmWtrbSy7ZfVbz_W65NMoz2f2ARImRggA5cGpTaQT0/edit?gid=1436585710#gid=1436585710)
 - **SonarQube**: Análisis estático de código (opcional)
 - **JIRA/TestRail**: Gestión de incidencias y pruebas (opcional)
 
